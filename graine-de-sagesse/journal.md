@@ -2,3 +2,6 @@
 
 | Date | Catégorie | Sujet | Format | Réseau | Heure | Statut / lien |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | Facebook | 15:30 | Publié – https://facebook.com/grainedesagesseedition/posts/1547463307237365 |
+| 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | TikTok | 15:30 | Publié – https://www.tiktok.com/@grainedesagesseci/video/7725491005679619359 |
+| 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | YouTube | 15:30 | Publié, miniature personnalisée refusée (Metricool affiche ERROR mais la vidéo est en ligne : ne pas la republier) – https://www.youtube.com/watch?v=5GBmOQk9zQk |
