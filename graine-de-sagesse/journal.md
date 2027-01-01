@@ -5,6 +5,6 @@
 | 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | Facebook | 15:30 | Publié – https://facebook.com/grainedesagesseedition/posts/1547463307237365 |
 | 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | TikTok | 15:30 | Publié – https://www.tiktok.com/@grainedesagesseci/video/7725491005679619359 |
 | 2026-12-31 | Enfants 3-12 ans | « On ne l'insulte pas. On l'arrose. » | Vidéo 4:3 1440×1080, 52 s | YouTube | 15:30 | Publié, miniature personnalisée refusée (Metricool affiche ERROR mais la vidéo est en ligne : ne pas la republier) – https://www.youtube.com/watch?v=5GBmOQk9zQk |
-| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | Facebook | 07:00 | Programmé |
-| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | TikTok | 07:00 | Programmé |
-| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | YouTube | 07:00 | Programmé |
+| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | Facebook | 07:00 | Publié – https://facebook.com/grainedesagesseedition/posts/1193361986998371 |
+| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | TikTok | 07:00 | Publié – https://www.tiktok.com/@grainedesagesseci/video/7725731533356600607 |
+| 2027-01-01 | Valeurs africaines | La bénédiction du Nouvel An (« Le cadeau incassable ») | Vidéo 4:3 1440×1080, 58 s | YouTube | 07:00 | ÉCHEC, vidéo non mise en ligne : quota quotidien d'envois de l'API YouTube dépassé (erreur renvoyée par Metricool). À reprogrammer après validation du propriétaire |
