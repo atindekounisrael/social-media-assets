@@ -15,3 +15,16 @@ Dessin animé 2D 4:3 (1440 × 1080, 30 i/s), outils gratuits uniquement.
 
 Personnages de la série : Kofi (8 ans, uniforme kaki, sac orange), maman Awa (foulard orange, haut orange, pagne vert),
 Papi (calotte verte, barbe blanche, boubou crème).
+
+## Version 2 (depuis le 01/01/2027) : `moteur.js` + un dossier par épisode
+`film.js`, `tts.py` et `mix.py` restent ceux du 31/12/2026. Pour un nouvel épisode, partir de `episodes/<dernier jour>/` :
+- `tts.py` : répliques (liste L) ; teste plusieurs prises et garde la mieux comprise. Voix : nar, mam, pap, kof (voix d'enfant). Hauteur déjà corrigée.
+- `mix.py` : réglages en tête (`gap`, `TRISTE`, `TEMPO`, `CARILLON`, `DJEMBE`) ; adapter aussi les index des bruitages (choc, applaudissements). Écrit `timing.json`.
+- `episode.js` : `CUT` (sous-titres coupés par `|`) et scènes `S.push({t0,t1,f(t,u,a)})`.
+- Rendu : copier `moteur.js` et les 3 fichiers dans le dossier de travail, puis `LOGO=<logo> EP=episode.js node moteur.js sheet planche.jpg 1,5,9 3`,
+  `node moteur.js r a.mp4 0 .5` et `node moteur.js r b.mp4 .5 1`, concat, son avec `-af volume=-1.3dB`. Vignette : `node moteur.js still mini.jpg 2.75`.
+- faster-whisper : lui donner un tableau audio (soundfile), pas un chemin de fichier (erreur `metadata_errors`).
+
+Personnages ajoutés : papa (barbe, chemise verte), mamie (foulard vert, lunettes, robe bordeaux), aminata (tresses à perles, jupe wax).
+Kofi : `fete:1` = tunique wax orange. Poses : `pose:'assis'` avec `legs` réduit, `pose:'genoux'`. Coude vers le bas : `br:-1` (droite), `bl:1` (gauche).
+Décors ajoutés : fete (2700 px), nuit, recit (classe), baobab. Accessoires : graine, voiture, roue, cadeau, fauteuil, fanions, conf, dos (élève de dos), bulle, halo.
