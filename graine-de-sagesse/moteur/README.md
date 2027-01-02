@@ -28,3 +28,9 @@ Papi (calotte verte, barbe blanche, boubou crème).
 Personnages ajoutés : papa (barbe, chemise verte), mamie (foulard vert, lunettes, robe bordeaux), aminata (tresses à perles, jupe wax).
 Kofi : `fete:1` = tunique wax orange. Poses : `pose:'assis'` avec `legs` réduit, `pose:'genoux'`. Coude vers le bas : `br:-1` (droite), `bl:1` (gauche).
 Décors ajoutés : fete (2700 px), nuit, recit (classe), baobab. Accessoires : graine, voiture, roue, cadeau, fauteuil, fanions, conf, dos (élève de dos), bulle, halo.
+
+## Ajouts du 02/01/2027
+Personnage : yao (coupe haute, maillot bleu n° 7, short marine ; voix `yao`). Voix de mamie : `mami`. Sous-titres bleus pour Yao, roses pour Mamie.
+Décors : terrain (2900 px : boutique, mur peint, but en bois), veranda. Accessoires : ballon, chiffon (ballon de tissus), camion, cerf (cerf-volant), tambour, cube, ours, tabouret, eclats, potFleur.
+`mid:top=>…` dans `person` dessine un objet tenu contre le ventre, sous les mains. Écran partagé en diagonale : scène 5 de l'épisode 2027-01-02.
+Prononciation : « Yao, lui » ou « Yao + verbe » en début de phrase est parfois mal compris ; une virgule ou un point d'exclamation après le prénom aide.
